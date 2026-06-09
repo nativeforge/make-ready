@@ -1,0 +1,45 @@
+{
+  "name": "@nativelayer.dev/make-ready",
+  "version": "0.0.1",
+  "description": "Patch any Web Component and make it awaitable — without touching its source.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "make-ready-logo.jpg"
+  ],
+  "keywords": [
+    "web-components",
+    "custom-elements",
+    "ready",
+    "awaitable",
+    "prototype-injection",
+    "lifecycle",
+    "third-party",
+    "DOM",
+    "connectedCallback"
+  ],
+  "license": "MIT",
+  "author": "ynck-chrl",
+  "homepage": "https://nativelayer.dev/docs/make-ready",
+  "bugs": {
+    "url": "https://github.com/nativeforge/make-ready/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nativeforge/make-ready"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
